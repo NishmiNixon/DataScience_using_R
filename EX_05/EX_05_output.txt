@@ -1,0 +1,69 @@
+endance":92,"marks":81,"skills":["R","SQL"]}')
+List of 6
+ $ nInserted  : int 1
+ $ nMatched   : int 0
+ $ nModified  : int 0
+ $ nRemoved   : int 0
+ $ nUpserted  : int 0
+ $ writeErrors: list()
+ist of 6
+ $ nInserted  : int 1
+ $ nMatched   : int 0
+ $ nModified  : int 0
+ $ nRemoved   : int 0
+ $ nUpserted  : int 0
+ $ writeErrors: list()
+List of 6
+ $ nInserted  : int 1
+ $ nMatched   : int 0
+ $ nModified  : int 0
+ $ nRemoved   : int 0
+ $ nUpserted  : int 0
+ $ writeErrors: list()
+List of 6
+ $ nInserted  : int 1
+ $ nMatched   : int 0
+ $ nModified  : int 0
+ $ nRemoved   : int 0
+ $ nUpserted  : int 0
+ $ writeErrors: list()
+List of 6
+ $ nInserted  : int 1
+ $ nMatched   : int 0
+ $ nModified  : int 0
+ $ nRemoved   : int 0
+ $ nUpserted  : int 0
+ $ writeErrors: list()
+List of 5
+ $ nInserted  : num 1
+ $ nMatched   : num 0
+ $ nRemoved   : num 0
+ $ nUpserted  : num 0
+ $ writeErrors: list()
+Documents inserted: 6 
+CSE students (name and marks):
+    name marks
+1   Asha    81
+2 Charan    68
+3  Farah    47
+Students with marks >= 60, highest first:
+    name dept marks
+1  Eswar   IT    90
+2   Asha  CSE    81
+3 Charan  CSE    68
+Students who know R: 3 
+List of 3
+ $ modifiedCount: int 1
+ $ matchedCount : int 1
+ $ upsertedCount: int 0
+After update, Divya's marks:
+   name marks
+1 Divya    40
+Department-wise average marks:
+  _id avg_marks students
+1 CSE  65.33333        3
+2 ECE  40.00000        1
+3  IT  72.50000        2
+Documents after delete: 5 
+:", mean(all$marks), "\n")
+Average marks of remaining students: 68.2
